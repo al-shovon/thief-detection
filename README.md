@@ -25,8 +25,10 @@ and timestamp - the moment a person shows up.
 
 ## Demo
 
-demo_output/img2  
-demo_output/img4
+<p align="center">
+  <img src="demo_output/img2.jpg" alt="human capture 2" width="50%" />
+  <img src="demo_output/img4.png" alt="Telegram notification" width="50%" />
+</p>
 
 ## Tech stack
 
@@ -174,9 +176,9 @@ logs/events.csv
 ```
 
 <p align="center">
-  <img src="demo_output/img1" alt="human capture 1" width="32%" />
-  <img src="demo_output/img2" alt="human capture 2" width="32%" />
-  <img src="demo_output/img4" alt="Telegram notification" width="32%" />
+  <img src="demo_output/img1.jpg" alt="human capture 1" width="32%" />
+  <img src="demo_output/img2.jpg" alt="human capture 2" width="32%" />
+  <img src="demo_output/img4.png" alt="Telegram notification" width="32%" />
 </p>
 
 
