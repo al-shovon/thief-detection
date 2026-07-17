@@ -1,0 +1,4 @@
+opencv-python>=4.9
+ultralytics>=8.2
+requests>=2.31
+python-dotenv>=1.0

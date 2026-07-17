@@ -1,0 +1,8 @@
+captures/
+logs/
+*.pt
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
