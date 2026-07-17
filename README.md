@@ -26,9 +26,9 @@ and timestamp - the moment a person shows up.
 ## Demo
 
 <p align="center">
-  <img src="demo_output/img1.jpg" alt="human capture 1" width="32%" height = "150"/>
-  <img src="demo_output/img2.jpg" alt="human capture 2" width="32%" height = "150"/>
-  <img src="demo_output/img4.png" alt="Telegram notification" width="32%" height = "300"/>
+  <img src="demo_output/img1.jpg" alt="human capture 1" width="32%"/>
+  <img src="demo_output/img2.jpg" alt="human capture 2" width="32%"/>
+  <img src="demo_output/img4.png" alt="Telegram notification" width="32%" height = "400"/>
 </p>
 
 Plus a Telegram message with the same photo and a caption like:
