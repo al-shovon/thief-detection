@@ -26,9 +26,17 @@ and timestamp - the moment a person shows up.
 ## Demo
 
 <p align="center">
-  <img src="demo_output/img2.jpg" alt="human capture 2" width="50%" />
-  <img src="demo_output/img4.png" alt="Telegram notification" width="50%" />
+  <img src="demo_output/img1.jpg" alt="human capture 1" width="32%" height = "150"/>
+  <img src="demo_output/img2.jpg" alt="human capture 2" width="32%" height = "150"/>
+  <img src="demo_output/img4.png" alt="Telegram notification" width="32%" height = "300"/>
 </p>
+
+Plus a Telegram message with the same photo and a caption like:
+```
+Human detected
+Time: 2026-07-15 14:32:10
+Confidence: 0.87
+```
 
 ## Tech stack
 
@@ -165,29 +173,6 @@ detect motion:
 python3 -c "import torch, torchvision; print(torchvision.ops.nms(torch.tensor([[0.,0.,1.,1.]]), torch.tensor([0.9]), 0.5))"
 ```
 If that runs without error, YOLO's postprocessing will too.
-
-## Sample output
-
-```
-demo_output/img1
-demo_output/img2
-demo_output/img4
-logs/events.csv
-```
-
-<p align="center">
-  <img src="demo_output/img1.jpg" alt="human capture 1" width="32%" />
-  <img src="demo_output/img2.jpg" alt="human capture 2" width="32%" />
-  <img src="demo_output/img4.png" alt="Telegram notification" width="32%" />
-</p>
-
-
-Plus a Telegram message with the same photo and a caption like:
-```
-Human detected
-Time: 2026-07-15 14:32:10
-Confidence: 0.87
-```
 
 ## Roadmap
 
