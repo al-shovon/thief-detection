@@ -173,6 +173,13 @@ demo_output/img4
 logs/events.csv
 ```
 
+<p align="center">
+  <img src="demo_output/img1" alt="human capture 1" width="32%" />
+  <img src="demo_output/img2" alt="human capture 2" width="32%" />
+  <img src="demo_output/img4" alt="Telegram notification" width="32%" />
+</p>
+
+
 Plus a Telegram message with the same photo and a caption like:
 ```
 Human detected
