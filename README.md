@@ -25,8 +25,8 @@ and timestamp - the moment a person shows up.
 
 ## Demo
 
-captures/img2
-captures/img4
+demo_output/img2  
+demo_output/img4
 
 ## Tech stack
 
@@ -167,9 +167,9 @@ If that runs without error, YOLO's postprocessing will too.
 ## Sample output
 
 ```
-captures/img1
-captures/img2
-captures/img4
+demo_output/img1
+demo_output/img2
+demo_output/img4
 logs/events.csv
 ```
 
