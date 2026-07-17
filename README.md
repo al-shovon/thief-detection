@@ -25,8 +25,8 @@ and timestamp - the moment a person shows up.
 
 ## Demo
 
-_Add a screenshot or short GIF of the preview window here once you've
-run it - e.g. `docs/demo.gif`._
+captures/img2
+captures/img4
 
 ## Tech stack
 
@@ -167,7 +167,9 @@ If that runs without error, YOLO's postprocessing will too.
 ## Sample output
 
 ```
-captures/human_20260715_143210_483.jpg
+captures/img1
+captures/img2
+captures/img4
 logs/events.csv
 ```
 
