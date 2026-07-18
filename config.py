@@ -14,7 +14,7 @@ load_dotenv()  # reads TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID from a local .env f
 # ---------------------------------------------------------------------
 # Camera
 # ---------------------------------------------------------------------
-CAMERA_INDEX = 0          # Logitech C270 is usually /dev/video1 on your
+CAMERA_INDEX = 0          
                            # setup; change to 0 if it doesn't open, or
                            # check with `ls /dev/video*`.
 FRAME_WIDTH = 640
@@ -24,7 +24,7 @@ FRAME_HEIGHT = 480
 # Motion detection
 # ---------------------------------------------------------------------
 # Every incoming frame is compared against the frame that was captured
-# ~REFERENCE_WINDOW_SEC seconds ago (your spec: "difference between two
+# ~REFERENCE_WINDOW_SEC seconds ago (spec: "difference between two
 # frames within two seconds").
 REFERENCE_WINDOW_SEC = 2.0
 
