@@ -23,12 +23,24 @@ and timestamp - the moment a person shows up.
   Smart cooldown means one continuous presence doesn't spam your phone.
 - **Fully configurable** - every threshold lives in one `config.py`.
 
-## Demo
+## Demo Picture And Recorded Video
 
 <p align="center">
   <img src="demo_output/img1.jpg" alt="human capture 1" width="32%"/>
   <img src="demo_output/img2.jpg" alt="human capture 2" width="32%"/>
   <img src="demo_output/img4.png" alt="Telegram notification" width="32%" height = "400"/>
+</p>
+
+<h2 align="center">🎥 Project Demo Video</h2>
+
+<p align="center">
+  <a href="https://youtu.be/j9lKrDCO8V0" target="_blank">
+    <img
+      src="https://img.youtube.com/vi/j9lKrDCO8V0/maxresdefault.jpg"
+      alt="Watch Demo Video"
+      width="800"
+    />
+  </a>
 </p>
 
 Plus a Telegram message with the same photo and a caption like:
@@ -86,50 +98,6 @@ Python 3.12 - OpenCV - Ultralytics YOLOv8 - PyTorch (CPU) - Telegram Bot API
    `SAVE_ONLY_HUMANS = False` in `config.py` to save everything instead
    - notifications stay human-only either way.
 
-## Getting started
-
-```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
-
-python3 -m venv .venv
-source .venv/bin/activate
-
-# CPU-only torch + torchvision together, from the SAME index, in the
-# SAME command - otherwise pip can pull in the full CUDA build, or a
-# torchvision that doesn't match your torch build and breaks native
-# ops like nms (see Troubleshooting below)
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
-
-pip install -r requirements.txt
-```
-
-First run downloads `yolov8n.pt` automatically (~6 MB).
-
-### Telegram bot setup (one-time)
-
-1. In Telegram, message **@BotFather** -> `/newbot` -> follow the
-   prompts. You'll get a token that looks like
-   `123456789:AAHk2X...` - this is `TELEGRAM_BOT_TOKEN`.
-2. Get your chat ID - easiest way: message **@userinfobot** and it
-   replies with your numeric ID directly. (Alternative: send any
-   message to your new bot, then open
-   `https://api.telegram.org/bot<TOKEN>/getUpdates` in a browser and
-   read `"chat":{"id": ...}` from the JSON.)
-3. Copy `.env.example` to `.env` and fill in both values:
-   ```bash
-   cp .env.example .env
-   ```
-   ```
-   TELEGRAM_BOT_TOKEN=123456789:AAHk2X...
-   TELEGRAM_CHAT_ID=987654321
-   ```
-   `.env` is already in `.gitignore` - it will never get committed.
-   Don't paste real tokens anywhere else, including issues or commits.
-
-If `.env` is missing or incomplete, the program still runs and saves
-images normally - it just logs that Telegram notifications are
-disabled, instead of crashing.
 
 ## Usage
 
@@ -146,7 +114,7 @@ All of these live in `config.py`:
 
 | Setting | Default | What it does |
 |---|---|---|
-| `CAMERA_INDEX` | `1` | Which webcam to open. Check `ls /dev/video*` if it fails. |
+| `CAMERA_INDEX` | `1` | Which webcam to open. |
 | `MOTION_THRESHOLDS` | small 0.5% / medium 2% / large 6% | % of frame that must change to count as motion; watch the live overlay in the preview window to tune. |
 | `MIN_CONTOUR_AREA` | `500` | Filters tiny noise contours before the % is computed. |
 | `YOLO_CONF_THRESHOLD` | `0.45` | Minimum YOLO confidence to accept a detection; raise it if you're getting confident-but-wrong labels, lower it if real people are being missed. |
@@ -174,14 +142,6 @@ python3 -c "import torch, torchvision; print(torchvision.ops.nms(torch.tensor([[
 ```
 If that runs without error, YOLO's postprocessing will too.
 
-## Roadmap
-
-- WhatsApp and/or email as additional notification channels.
-- ROI-padded classification and a confidence-confirmation step to cut
-  down on false-positive "human" detections.
-- Optional duration-based rule (only notify once a human has been
-  present continuously for N seconds) for spaces where instant alerts
-  are too trigger-happy.
 
 ## License
 
